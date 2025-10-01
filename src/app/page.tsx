@@ -68,7 +68,7 @@ export default function Home() {
                 Web-Slinger Central
                 </h1>
                 <p className="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-slate-200">
-                Your ultimate interactive hub for all things Spider-Man.
+                We love spider man
                 </p>
                 <Button asChild className="mt-8 font-bold" size="lg">
                 <Link href="/characters">
