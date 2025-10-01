@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-spider",
+      "description": "Spider-Man perched on a skyscraper overlooking a neon-lit city at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1635634429269-baa64e5f52b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGlkZXJtYW4lMjBjaXR5fGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman city"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A dynamic action shot of Spider-Man swinging between buildings.",
+      "imageUrl": "https://images.unsplash.com/photo-1725823977094-093d26902d7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGlkZXJtYW4lMjBzd2luZ2luZ3xlbnwwfHx8fDE3NTkzMTI5MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman swinging"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A close-up of Spider-Man's mask, showing the detailed texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1648649459257-f8fb0bce6ec9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGlkZXJtYW4lMjBtYXNrfGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman mask"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Spider-Man in a stealth suit, crouched in the shadows.",
+      "imageUrl": "https://images.unsplash.com/photo-1685638698054-bcc80454eafa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcGlkZXJtYW4lMjBzdGVhbHRofGVufDB8fHx8MTc1OTMxMjkxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman stealth"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Green Goblin flying on his glider with a menacing grin.",
+      "imageUrl": "https://images.unsplash.com/photo-1637715925533-4c33bd22908e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlbiUyMGdvYmxpbnxlbnwwfHx8fDE3NTkyNjUzMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green goblin"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Doctor Octopus with his mechanical arms extended.",
+      "imageUrl": "https://images.unsplash.com/photo-1533583919891-dd3818f3b5ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkb2N0b3IlMjBvY3RvcHVzfGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor octopus"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Venom with his symbiotic tendrils lashing out.",
+      "imageUrl": "https://images.unsplash.com/photo-1695368461587-f8684f04b43a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2ZW5vbSUyMG1vbnN0ZXJ8ZW58MHx8fHwxNzU5MzEyOTEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "venom monster"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A stylized comic book panel of Spider-Man fighting a villain.",
+      "imageUrl": "https://images.unsplash.com/photo-1620336655055-088d06e36bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21pYyUyMGJvb2t8ZW58MHx8fHwxNzU5MzEyOTEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "comic book"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Spider-Man landing heroically in the middle of a street.",
+      "imageUrl": "https://images.unsplash.com/photo-1660399013766-4bb3a466c15b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGlkZXJtYW4lMjBsYW5kaW5nfGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman landing"
+    },
+    {
+      "id": "gallery-9",
+      "description": "A dramatic shot of Spider-Man looking over the city from a gargoyle.",
+      "imageUrl": "https://images.unsplash.com/photo-1668381868969-64447587238f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGlkZXJtYW4lMjByb29mdG9wfGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman rooftop"
+    },
+    {
+      "id": "gallery-10",
+      "description": "A cinematic shot of Spider-Man crawling up a glass skyscraper.",
+      "imageUrl": "https://images.unsplash.com/photo-1600066340098-c4a029e94952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGlkZXJtYW4lMjBjcmF3bGluZ3xlbnwwfHx8fDE3NTkzMTI5MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spiderman crawling"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Mary Jane Watson in a classic comic book art style.",
+      "imageUrl": "https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTI3NTk3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "gallery-12",
+      "description": "The symbiote suit taking over Spider-Man.",
+      "imageUrl": "https://images.unsplash.com/photo-1688549476490-e67b517c877c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXJrJTIwc3BpZGVybWFufGVufDB8fHx8MTc1OTMxMjkxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark spiderman"
+    }
+  ]
 }
